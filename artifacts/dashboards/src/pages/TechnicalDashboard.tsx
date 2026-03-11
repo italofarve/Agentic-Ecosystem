@@ -235,7 +235,7 @@ export default function TechnicalDashboard() {
         {/* AI Capabilities */}
         <section>
           <h2 className="text-lg font-semibold mb-1 flex items-center gap-2 text-slate-800">
-            <i className="fas fa-brain text-violet-500"></i> AI Capabilities Detailed
+            <i className="fas fa-brain text-violet-500"></i> AI & Business Detailed
           </h2>
           <p className="text-sm text-slate-500 mb-4">27 skills across 5 categories - Current proficiency levels</p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
