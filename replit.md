@@ -91,6 +91,19 @@ Generated Zod schemas from the OpenAPI spec (e.g. `HealthCheckResponse`). Used b
 
 Generated React Query hooks and fetch client from the OpenAPI spec (e.g. `useHealthCheck`, `healthCheck`).
 
+### `artifacts/dashboards` (`@workspace/dashboards`)
+
+React + Vite frontend-only app with two dashboards for the Agentic Ecosystem:
+
+- **Business Impact Dashboard** (`/`) — Executive-level view showing ROI metrics (54M EUR), industry impact across 8 sectors, ecosystem advantages, current focus areas, and technical evolution summary
+- **Technical Dashboard** (`/tech`) — Detailed technical view with AI capabilities (27 skills across 6 categories with proficiency levels), system health (infrastructure, active agents, security), industry agent teams with status, and reusable assets & frameworks
+
+Both dashboards link to each other. Dark theme with gradient accents. Uses Font Awesome icons via CDN, Tailwind CSS, and wouter for client-side routing. No backend required.
+
+- Entry: `src/App.tsx` — wouter routing between `/` and `/tech`
+- Pages: `src/pages/BusinessDashboard.tsx`, `src/pages/TechnicalDashboard.tsx`
+- `pnpm --filter @workspace/dashboards run dev` — run the dev server
+
 ### `scripts` (`@workspace/scripts`)
 
 Utility scripts package. Each script is a `.ts` file in `src/` with a corresponding npm script in `package.json`. Run scripts via `pnpm --filter @workspace/scripts run <script>`. Scripts can import any workspace package (e.g., `@workspace/db`) by adding it as a dependency in `scripts/package.json`.
