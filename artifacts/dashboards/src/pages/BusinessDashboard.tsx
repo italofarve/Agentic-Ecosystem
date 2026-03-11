@@ -367,10 +367,18 @@ export default function BusinessDashboard() {
               </div>
             </div>
           </div>
-          <div className="mt-3 flex items-center gap-2 text-xs text-slate-500 bg-blue-50 border border-blue-100 rounded-lg p-3">
-            <i className="fas fa-info-circle text-blue-500"></i>
-            <span>Technical evolution drives business impact. Each capability improvement translates to faster deployment and higher ROI.</span>
-          </div>
+          <Link href="/tech" className="mt-4 flex items-center justify-between bg-gradient-to-r from-blue-50 to-violet-50 border border-blue-200 rounded-xl p-4 group hover:from-blue-100 hover:to-violet-100 transition-all">
+            <div className="flex items-center gap-3">
+              <div className="w-9 h-9 rounded-lg bg-blue-100 flex items-center justify-center group-hover:bg-blue-200 transition-colors">
+                <i className="fas fa-cogs text-blue-600"></i>
+              </div>
+              <div>
+                <div className="text-sm font-semibold text-slate-800">Explore the full Technical Dashboard</div>
+                <div className="text-xs text-slate-500">Deep dive into 27 skills, system health, agent teams, and reusable frameworks</div>
+              </div>
+            </div>
+            <i className="fas fa-arrow-right text-blue-500 group-hover:translate-x-1 transition-transform"></i>
+          </Link>
         </section>
 
         <DashboardFooter />
