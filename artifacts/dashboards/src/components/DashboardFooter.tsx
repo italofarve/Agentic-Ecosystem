@@ -36,7 +36,7 @@ export default function DashboardFooter() {
         <div className="space-y-2">
           <div className="flex items-center gap-2">
             <i className="fab fa-linkedin text-slate-400"></i>
-            <a href="https://www.linkedin.com/in/italofarve/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 transition-colors">Italo FarVe LinkedIn</a>
+            <a href="https://www.linkedin.com/in/italofarve/" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-700 transition-colors">Italo FarVe -  LinkedIn</a>
           </div>
           <div className="flex items-center gap-2">
             <i className="fas fa-code text-slate-400"></i>
