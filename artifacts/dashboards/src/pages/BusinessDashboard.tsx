@@ -79,7 +79,6 @@ export default function BusinessDashboard() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-50 to-slate-100 text-slate-900">
       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-8">
         {/* Header */}
         <header className="flex flex-col gap-3">
@@ -267,7 +266,7 @@ export default function BusinessDashboard() {
             <div className="rounded-xl border border-slate-200 bg-white p-5 space-y-4 shadow-sm">
               <div className="flex items-center gap-2">
                 <i className="fas fa-brain text-violet-500"></i>
-                <h3 className="font-semibold text-slate-800">AI Capabilities Progress</h3>
+                <h3 className="font-semibold text-slate-800">AI & Business Skills Progress</h3>
               </div>
               <div className="grid grid-cols-3 gap-3">
                 {[{ l: "Total Skills", v: "27" }, { l: "Average Level", v: "3.5/5" }, { l: "Mastered (L4-5)", v: "8" }].map(s => (
