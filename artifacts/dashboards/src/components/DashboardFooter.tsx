@@ -45,7 +45,7 @@ export default function DashboardFooter() {
         </div>
       </div>
       <div className="text-center space-y-1 text-xs text-slate-400 border-t border-slate-100 pt-4">
-        <p>Agentic Ecosystem | Inspired by MIT &times; Harvard &times; IE innovation frameworks</p>
+        <p>Sami, Agentic Ecosystem | Inspired by MIT &times; Harvard &times; IE innovation frameworks</p>
         <p>&copy; 2026 Italo FarVe | All systems operational</p>
       </div>
     </footer>
