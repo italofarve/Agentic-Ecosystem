@@ -32,11 +32,11 @@ const capabilities = [
   {
     icon: "fa-tools", title: "Frameworks & Tools", level: "3.5",
     skills: [
-      { name: "Google ADK", level: 4, desc: "Agent orchestration core" },
+      { name: "Google ADK", level: 4, desc: "Google Agent Development" },
       { name: "CrewAI", level: 3, desc: "Multi-agent coordination" },
       { name: "LangChain/LangGraph", level: 3, desc: "Workflow orchestration" },
       { name: "n8n Integration", level: 3, desc: "Automation workflows" },
-      { name: "Eleven Labs", level: 2, desc: "Google Agent Development" },
+      { name: "Eleven Labs", level: 2, desc: "AI Voice Tools" },
     ]
   },
   {
