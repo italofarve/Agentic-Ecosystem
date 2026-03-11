@@ -96,7 +96,7 @@ const activeAgents = [
 const securityItems = [
   { icon: "fa-check-circle", color: "text-emerald-500", title: "HTTPS Encryption", value: "Active", desc: "Let's Encrypt certificate" },
   { icon: "fa-check-circle", color: "text-emerald-500", title: "Firewall", value: "Enabled", desc: "UFW with minimal ports" },
-  { icon: "fa-exclamation-triangle", color: "text-amber-500", title: "Drive Sync", value: "Limited", desc: "10 files/day policy" },
+  { icon: "fa-check-circle", color: "text-emerald-500", title: "Drive Sync", value: "Enabled", desc: "Automated recurring backup policy" },
   { icon: "fa-check-circle", color: "text-emerald-500", title: "Data Governance", value: "Active", desc: "Framework implemented" },
 ];
 
